@@ -321,4 +321,5 @@ with tab_port:
     st.markdown(f"#### แผนการลงทุนที่ระบบแนะนำ: <span style='color:#FBBF24;'>{pred_plan}</span>", unsafe_allow_html=True)
     
     # ตรวจสอบกรณีอยู่ใกล้เส้นแบ่ง Plan B และ Plan C (ตาม Error Analysis ในสไลด์ที่ 7)
-    prob_b = prob_dict.get("Plan B:
+    # ตัวอย่างรูปแบบที่ถูกต้อง (ปรับข้อความหลัง Plan B: ให้ตรงกับโค้ดเดิมของคุณ)
+prob_b = prob_dict.get("Plan B: ชื่อแผน", 0)

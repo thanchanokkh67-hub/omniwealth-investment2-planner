@@ -1,0 +1,70 @@
+{
+  "project_title": "Multi-Asset Investment Analyzer",
+  "generated_at": "2026-12-02T14:25:59.689159",
+  "seed": 42,
+  "dataset_rows_cols": [
+    1000,
+    6
+  ],
+  "features": [
+    "age",
+    "horizon",
+    "wealth_ratio",
+    "risk_tolerance",
+    "alt_interest"
+  ],
+  "target_classes": [
+    "Plan A",
+    "Plan B",
+    "Plan C",
+    "Plan D"
+  ],
+  "best_model": "Logistic Regression",
+  "best_test_accuracy_pct": 76.5,
+  "model_comparison": [
+    {
+      "Model": "Baseline (Most Frequent)",
+      "Test_Accuracy_pct": 40.0,
+      "CV_5Fold_Mean_pct": 40.37,
+      "CV_5Fold_Std_pct": 0.31
+    },
+    {
+      "Model": "Random Forest",
+      "Test_Accuracy_pct": 72.5,
+      "CV_5Fold_Mean_pct": 75.88,
+      "CV_5Fold_Std_pct": 2.08
+    },
+    {
+      "Model": "Logistic Regression",
+      "Test_Accuracy_pct": 76.5,
+      "CV_5Fold_Mean_pct": 77.62,
+      "CV_5Fold_Std_pct": 3.63
+    }
+  ],
+  "confusion_matrix": [
+    [
+      9,
+      8,
+      0,
+      0
+    ],
+    [
+      1,
+      49,
+      6,
+      1
+    ],
+    [
+      0,
+      14,
+      57,
+      9
+    ],
+    [
+      0,
+      0,
+      8,
+      38
+    ]
+  ]
+}
